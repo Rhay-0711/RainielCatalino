@@ -20,13 +20,16 @@ public class procesarDatos {
 
     public procesarDatos(datosParticipanteGUI datosParticipante) {
         this.datosParticipante = datosParticipante;
+    }
+
+    public void capturarDatos() {
         nombre = datosParticipante.getnombre().getText();
         apellido = datosParticipante.getapellidos().getText();
         matricula = datosParticipante.getmatricula().getText();
         cuatrimestre = datosParticipante.getcuatrimestre().getText();
     }
 
-    public void mostrar() {
+    public void presentarDatos() {
 
         JOptionPane.showMessageDialog(null, "Nombre: " + nombre + "\nApellidos: " + apellido
                 + "\nMatricula: " + matricula + "\nCuatrimestre: " + cuatrimestre);

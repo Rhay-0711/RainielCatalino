@@ -206,13 +206,14 @@ public class datosParticipanteGUI extends javax.swing.JFrame {
     private void presentarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_presentarActionPerformed
 
         validarCampo();
-        datos.mostrar();
+        datos.presentarDatos();
 
     }//GEN-LAST:event_presentarActionPerformed
 
     private void capturarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_capturarActionPerformed
         validarCampo();
         datos = new procesarDatos(this);
+        datos.capturarDatos();
     }//GEN-LAST:event_capturarActionPerformed
 
     private void nombreActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_nombreActionPerformed
